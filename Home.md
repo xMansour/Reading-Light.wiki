@@ -1,0 +1,1 @@
+Download the app from [Play store](https://play.google.com/store/apps/details?id=com.mansourappdevelopment.androidapp.dailyquote)
